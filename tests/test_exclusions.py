@@ -15,7 +15,7 @@ import pandas as pd
 import pytest
 
 REPO = Path(__file__).resolve().parent.parent
-MAIN = REPO / "GFH_Inventory_Aging_Processor.py"
+MAIN = REPO / "GFH_Inventory_Aging_Processor_Qt.py"
 
 PIPELINE_FUNCS = (
     "normalize_imei",
