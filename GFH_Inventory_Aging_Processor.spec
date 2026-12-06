@@ -4,7 +4,7 @@ _year = _dt.date.today().year
 
 SPEC_DOC = f"""PyInstaller spec (PySide6/Qt build)
 Developed by www.3SVerse.com © {_year}
-Build command: pyinstaller GFH_Inventory_Aging_Processor_Qt.spec
+Build command: pyinstaller GFH_Inventory_Aging_Processor.spec
 
 Pilot spec for the project-wide Tkinter -> PySide6 migration. Ships
 alongside GFH_Inventory_Aging_Processor.spec (the Tkinter build) - this
@@ -15,7 +15,7 @@ same config file locations; only the UI toolkit differs.
 block_cipher = None
 
 a = Analysis(
-    ['GFH_Inventory_Aging_Processor_Qt.py'],
+    ['GFH_Inventory_Aging_Processor.py'],
     pathex=['.'],
     binaries=[],
     datas=[
@@ -105,7 +105,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='GFH_Inventory_Aging_Processor_Qt',
+    name='GFH_Inventory_Aging_Processor',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

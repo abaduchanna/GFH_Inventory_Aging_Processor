@@ -2,7 +2,7 @@
 # Developed by www.3SVerse.com
 #
 # tkinterdnd2 is only used by the Tkinter build (GFH_Inventory_Aging_Processor.py).
-# PySide6 is only used by the Qt pilot build (GFH_Inventory_Aging_Processor_Qt.py) -
+# PySide6 is only used by the Qt pilot build (GFH_Inventory_Aging_Processor.py) -
 # both builds ship from this one repo during the migration, so both toolkits'
 # deps live here together.
 

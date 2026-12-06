@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         app:
-          - GFH_Inventory_Aging_Processor_Qt
+          - GFH_Inventory_Aging_Processor
 
     steps:
       - name: Checkout
