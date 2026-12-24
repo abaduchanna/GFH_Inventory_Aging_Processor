@@ -72,7 +72,7 @@ import json
 
 if not _HAS_GSPREAD or not _HAS_GSPREAD_FMT:
     _MISSING.append("gspread + gspread-formatting")
-if not _HAS_OUTLOOK:
+if sys.platform == "win32" and not _HAS_OUTLOOK:
     _MISSING.append("pywin32")
 if not _HAS_PIL:
     _MISSING.append("pillow")
